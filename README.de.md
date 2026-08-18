@@ -1,4 +1,4 @@
-# nemo.setup
+# setup-nemo
 
 [![Bash](https://img.shields.io/badge/Language-Bash-4EAA25?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform: Linux](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)](https://www.linux.org/)
@@ -18,7 +18,7 @@
 
 ## Über
 
-`nemo.setup` ist ein Bash-Skript, das den Nemo-Dateimanager unter Linux installiert und als Standard-Dateimanager konfiguriert. Das Skript arbeitet mit mehreren Desktop-Umgebungen und Linux-Distributionen zusammen und stellt sicher, dass Nemo als Standard-Handler für verzeichnisbezogene Dateivorgänge eingerichtet wird.
+`setup-nemo` ist ein Bash-Skript, das den Nemo-Dateimanager unter Linux installiert und als Standard-Dateimanager konfiguriert. Das Skript arbeitet mit mehreren Desktop-Umgebungen und Linux-Distributionen zusammen und stellt sicher, dass Nemo als Standard-Handler für verzeichnisbezogene Dateivorgänge eingerichtet wird.
 
 Das Skript:
 - erkennt den Paketmanager des Systems (`rpm-ostree`, `apt-get`, `dnf`, `pacman` oder `zypper`) und nutzt ihn

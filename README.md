@@ -1,4 +1,4 @@
-# nemo.setup
+# setup-nemo
 
 [![Bash](https://img.shields.io/badge/Language-Bash-4EAA25?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform: Linux](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)](https://www.linux.org/)
@@ -18,7 +18,7 @@
 
 ## About
 
-`nemo.setup` is a Bash script that installs the Nemo file manager on Linux and configures it as your default file manager. The script handles multiple desktop environments and Linux distributions to ensure Nemo is set as the default handler for directory-related file operations.
+`setup-nemo` is a Bash script that installs the Nemo file manager on Linux and configures it as your default file manager. The script handles multiple desktop environments and Linux distributions to ensure Nemo is set as the default handler for directory-related file operations.
 
 The script:
 - Detects and uses your system's package manager (rpm-ostree, apt-get, dnf, pacman, or zypper)
